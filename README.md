@@ -1,5 +1,7 @@
 # Fatura Olay Kaydı ve Replay
 
+[![Verify](https://github.com/olcayto-akbudak/invoice-event-replay/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/olcayto-akbudak/invoice-event-replay/actions/workflows/ci.yml)
+
 **Depo adı:** `invoice-event-replay` · Python 3.12+ · bağımsız çalışır · dış paket gerekmez.
 
 Geçersiz durum geçişlerini ve olay geçmişinin değiştirilmesini fark ederek projeksiyonu yeniden üretmek.
@@ -65,3 +67,8 @@ GitHub sürümü dosyaları depo kökünde tutar; `app.py` alan motorunu ve CLI 
 ## Bağlantı yaşam döngüsü
 
 SQLite transaction context bağlantıyı kendi başına kapatmaz. `sqlite_session` başarıda commit, hatada rollback yapar ve her durumda dosya tanıtıcısını kapatır. Test başlangıcında kapanan bağlantıya erişimin `ProgrammingError` verdiği kontrol edilir; geçici dosyalar Windows üzerinde kilitli kalmaz.
+
+## İlgili çalışmalar
+
+- [Fatura gönderiminde toparlanma](https://github.com/olcayto-akbudak/invoice-outbox-recovery)
+- [Ödeme ve fatura mutabakatı](https://github.com/olcayto-akbudak/payment-ledger-reconciliation)
